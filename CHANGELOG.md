@@ -2,6 +2,10 @@
 
 All notable changes per release. Versions follow [semver](https://semver.org) pre-1.0 conventions: minor bumps may include breaking changes (called out explicitly), patch bumps are docs, build and fixes only.
 
+## v0.5.9, 2026-12-01
+
+- The README has a new "More MetaTrader shit" section, and the [docs home page](https://psyb0t.github.io/docker-mql-compiler/) a closing line, linking to [psyb0t.github.io/metatrader](https://psyb0t.github.io/metatrader/), which lists my indicators, expert advisors and MQL libraries.
+
 ## v0.5.8, 2026-11-27
 
 - The agent skill now covers only using an `mql-compiler` command that is already installed: compiling sources and reading the JSON results. Install and upgrade steps are out of the skill and stay in the [documentation](https://psyb0t.github.io/docker-mql-compiler/). `references/installation.md` is removed, and the new `references/troubleshooting.md` lists the error messages the command prints, what each means and what to tell the user.

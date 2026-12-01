@@ -41,3 +41,5 @@ The first compile installs only the MT4 or MT5 toolchain your sources need, in a
 | Build, test and lint the project itself | [Development](development.md) |
 
 Agents get the same facts from the [mql-compiler skill](https://github.com/psyb0t/docker-mql-compiler/blob/master/.agents/skills/mql-compiler/SKILL.md), published to [ClawHub](https://clawhub.ai) with every release. The source is on [GitHub](https://github.com/psyb0t/docker-mql-compiler), and the image is [psyb0t/mql-compiler](https://hub.docker.com/r/psyb0t/mql-compiler) on Docker Hub.
+
+My MetaTrader indicators, expert advisors and MQL libraries, most of them free, are on [psyb0t.github.io/metatrader](https://psyb0t.github.io/metatrader/).
